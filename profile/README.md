@@ -1,9 +1,9 @@
 # WDL
 
-> Chinese version: [README.zh.md](README.zh.md)
+> 中文版：[README.zh.md](README.zh.md)
 
-Open infrastructure for running Workers-style applications on infrastructure you
-operate.
+Open-source infrastructure for running Workers-style applications on servers
+you operate.
 
 WDL is a self-hosted, multi-tenant Workers platform built on stock Cloudflare
 workerd. It keeps the Workers programming model and Wrangler-shaped workflow,
@@ -11,9 +11,9 @@ then adds the platform layer around workerd: tenant routing, control APIs, auth,
 KV, R2, D1, Durable Objects, Queues, Cron, Workflows, static assets, bindings,
 secrets, logs, metrics, and deployment lifecycle tooling.
 
-The platform targets single-region production operation rather than a demo-only stack.
-D1 and Durable Objects have explicit failover semantics, while runtime, scheduler, and
-Workflows dispatch paths are designed to be multi-replica safe. Operators still own
+The platform targets single-region production operation; it is not a demo-only stack.
+D1 and Durable Objects have explicit failover semantics, while the runtime, scheduler,
+and Workflows dispatch paths are designed to be multi-replica safe. Operators still own
 capacity planning, Redis/Valkey and storage durability, ingress protection, and regional
 disaster recovery.
 
@@ -27,11 +27,11 @@ disaster recovery.
 | [`wdl-dev/chat`](https://github.com/wdl-dev/chat) | [chat.wdl.dev](https://chat.wdl.dev/), a reference demo WDL Worker that builds WDL Workers with an AI agent, MicroVM sandbox, throwaway namespace deploys, and preview URLs. |
 | [`wdl-dev/aws-sigv4`](https://github.com/wdl-dev/aws-sigv4) | A small zero-dependency AWS SigV4 signer for web-standard runtimes and S3-compatible object storage, published as [`@wdl-dev/aws-sigv4`](https://www.npmjs.com/package/@wdl-dev/aws-sigv4). |
 
-First-party repositories live here too. The public WDL site and WDL Chat are
-normal Workers deployed to WDL: first-party applications deployed by WDL onto
-WDL.
+The organization also hosts first-party applications. The public WDL site and
+WDL Chat are normal Workers deployed to WDL: first-party applications deployed
+with WDL, onto WDL.
 
-## Start Points
+## Getting Started
 
 Application developers use `wdl` to deploy Workers-shaped projects to an
 operator-run WDL platform. The CLI never sends code to Cloudflare; `wdl deploy`
@@ -49,15 +49,17 @@ control plane as ordinary tenant workloads.
 ## Dogfooding
 
 WDL is developed by running real applications on it. The public site is a
-first-party Worker on the hosted preview. WDL Chat is the larger reference demo:
-an AI-assisted Worker development app that runs on WDL, generates WDL Worker
-code, deploys it to throwaway namespaces, and calls the preview URL.
+first-party Worker running on the WDL Team's experimental hosted preview. WDL
+Chat is the larger reference demo: an AI-assisted Worker development app that
+runs on WDL, generates WDL Worker code, deploys it to throwaway namespaces, and
+calls the preview URL.
 
 ## Cloudflare
 
-WDL builds around stock workerd instead of forking it. WDL is independent of
-Cloudflare, Inc.; Cloudflare, Cloudflare Workers, Wrangler, and workerd are
-trademarks or registered trademarks of Cloudflare, Inc.
+WDL is built around stock workerd rather than a fork of it. WDL is not
+affiliated with, endorsed by, or sponsored by Cloudflare, Inc.; Cloudflare,
+Cloudflare Workers, Wrangler, and workerd are trademarks or registered
+trademarks of Cloudflare, Inc.
 
 ## Links
 
@@ -66,6 +68,8 @@ Docs live with each repository. Docker images are published as
 [`getwdl/wdl-rust`](https://hub.docker.com/r/getwdl/wdl-rust). npm packages are
 published under [`@wdl-dev`](https://www.npmjs.com/org/wdl-dev). Contact:
 <hi@wdl.dev>.
+
+## License
 
 Unless stated otherwise, WDL projects in this organization are released under
 the Apache License 2.0.
