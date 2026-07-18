@@ -15,10 +15,11 @@ WDL 是基于原版（stock）Cloudflare workerd 的自托管多租户 Workers �
 | [`wdl-dev/wdl`](https://github.com/wdl-dev/wdl) | WDL 平台的 runtime 和 control plane。架构、HA/failover、运维、兼容性、安全模型和部署路径从这里开始。 |
 | [`wdl-dev/cli`](https://github.com/wdl-dev/cli) | 租户 CLI，以 [`@wdl-dev/cli`](https://www.npmjs.com/package/@wdl-dev/cli) 发布。用于初始化项目、通过 Wrangler dry-run 在本地打包、部署不可变的 worker 版本、管理资源，以及 tail 日志。 |
 | [`wdl-dev/site`](https://github.com/wdl-dev/site) | 公开站点 [wdl.dev](https://wdl.dev/)。它本身是一个第一方 WDL Worker，通过与普通租户应用相同的 CLI 路径部署。 |
+| [`wdl-dev/docs`](https://github.com/wdl-dev/docs) | 文档站 [wdl.md](https://wdl.md/)。把这里各个仓库的 markdown 汇总到一个域名下，同样是一个第一方 WDL Worker。任何页面加 `.md` 后缀，或请求 `text/markdown`，agent 拿到的是源文本而不是页面。 |
 | [`wdl-dev/chat`](https://github.com/wdl-dev/chat) | [chat.wdl.dev](https://chat.wdl.dev/)，一个用于构建 WDL Workers 的参考 demo，本身也是 WDL Worker：包含 AI agent、MicroVM 沙箱、临时 namespace 部署和 preview URL。 |
 | [`wdl-dev/aws-sigv4`](https://github.com/wdl-dev/aws-sigv4) | 面向 web 标准运行时和 S3 兼容对象存储的小型零依赖 AWS SigV4 签名库，以 [`@wdl-dev/aws-sigv4`](https://www.npmjs.com/package/@wdl-dev/aws-sigv4) 发布。 |
 
-这个组织也托管第一方应用。公开站点和 WDL Chat 都是部署到 WDL 上的普通 Workers：用 WDL 把第一方应用部署到 WDL 上。
+这个组织也托管第一方应用。公开站点、文档站和 WDL Chat 都是部署到 WDL 上的普通 Workers：用 WDL 把第一方应用部署到 WDL 上。
 
 ## 从哪里开始
 
@@ -38,7 +39,11 @@ WDL 围绕原版 workerd 构建，而不是 fork 它。WDL 与 Cloudflare, Inc. 
 
 ## 链接
 
-文档随各自的仓库分发。Docker 镜像发布为 [`getwdl/wdl-workerd`](https://hub.docker.com/r/getwdl/wdl-workerd) 和 [`getwdl/wdl-rust`](https://hub.docker.com/r/getwdl/wdl-rust)，npm 包发布在 [`@wdl-dev`](https://www.npmjs.com/org/wdl-dev) 组织下。联系方式：<hi@wdl.dev>。
+文档随各自的仓库分发，并汇总在 [wdl.md](https://wdl.md/)。Docker 镜像发布为 [`getwdl/wdl-workerd`](https://hub.docker.com/r/getwdl/wdl-workerd) 和 [`getwdl/wdl-rust`](https://hub.docker.com/r/getwdl/wdl-rust)，npm 包发布在 [`@wdl-dev`](https://www.npmjs.com/org/wdl-dev) 组织下。联系方式：<hi@wdl.dev>。
+
+## 参与贡献
+
+欢迎贡献。具体约定随各仓库维护，从你想参与的那个仓库的 README 开始。除非你明确声明其他条款，否则你有意提交以供收录的 contribution（定义见 Apache-2.0 license）均以 Apache-2.0 授权，不附加额外条款或条件。
 
 ## 许可证
 

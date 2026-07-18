@@ -24,12 +24,13 @@ disaster recovery.
 | [`wdl-dev/wdl`](https://github.com/wdl-dev/wdl) | The WDL platform runtime and control plane. Start here for architecture, HA/failover, operations, compatibility, security, and deployment paths. |
 | [`wdl-dev/cli`](https://github.com/wdl-dev/cli) | The tenant CLI, published as [`@wdl-dev/cli`](https://www.npmjs.com/package/@wdl-dev/cli). Use it to initialize projects, bundle with Wrangler dry-run, deploy immutable worker versions, manage resources, and tail logs. |
 | [`wdl-dev/site`](https://github.com/wdl-dev/site) | The public [wdl.dev](https://wdl.dev/) site, served as a first-party WDL Worker and deployed through the same CLI path as tenant applications. |
+| [`wdl-dev/docs`](https://github.com/wdl-dev/docs) | [wdl.md](https://wdl.md/) — the documentation for every repository here, aggregated from their markdown and served as another first-party WDL Worker. Append `.md` to any page, or ask for `text/markdown`, and an agent gets the source instead of the page. |
 | [`wdl-dev/chat`](https://github.com/wdl-dev/chat) | [chat.wdl.dev](https://chat.wdl.dev/), a reference demo WDL Worker that builds WDL Workers with an AI agent, MicroVM sandbox, throwaway namespace deploys, and preview URLs. |
 | [`wdl-dev/aws-sigv4`](https://github.com/wdl-dev/aws-sigv4) | A small zero-dependency AWS SigV4 signer for web-standard runtimes and S3-compatible object storage, published as [`@wdl-dev/aws-sigv4`](https://www.npmjs.com/package/@wdl-dev/aws-sigv4). |
 
-The organization also hosts first-party applications. The public WDL site and
-WDL Chat are normal Workers deployed to WDL: first-party applications deployed
-with WDL, onto WDL.
+The organization also hosts first-party applications. The public WDL site, the
+documentation site, and WDL Chat are normal Workers deployed to WDL: first-party
+applications deployed with WDL, onto WDL.
 
 ## Getting Started
 
@@ -63,11 +64,20 @@ trademarks of Cloudflare, Inc.
 
 ## Links
 
-Docs live with each repository. Docker images are published as
+Docs live with each repository and are aggregated at [wdl.md](https://wdl.md/).
+Docker images are published as
 [`getwdl/wdl-workerd`](https://hub.docker.com/r/getwdl/wdl-workerd) and
 [`getwdl/wdl-rust`](https://hub.docker.com/r/getwdl/wdl-rust). npm packages are
 published under [`@wdl-dev`](https://www.npmjs.com/org/wdl-dev). Contact:
 <hi@wdl.dev>.
+
+## Contributing
+
+Contributions are welcome. Guidance lives with each repository, so start from
+the README of the one you want to work on. Unless you explicitly state
+otherwise, any contribution intentionally submitted for inclusion, as defined in
+the Apache-2.0 license, is licensed under Apache-2.0 without any additional
+terms or conditions.
 
 ## License
 
