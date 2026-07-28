@@ -17,6 +17,16 @@ and Workflows dispatch paths are designed to be multi-replica safe. Operators st
 capacity planning, Redis/Valkey and storage durability, ingress protection, and regional
 disaster recovery.
 
+Two things not to conflate: the **software** and the **hosted preview**. The WDL
+software is built for production self-hosting on your own infrastructure. The
+instance the WDL Team operates (control at `api.wdl.dev`, workers on `*.wdl.sh`,
+and everything running on it — wdl.dev, wdl.md, chat.wdl.dev) is a permanent
+demo: it is redeployed at any time as the platform iterates and may be unstable,
+with no availability or durability commitments — but what it demonstrates is
+exactly what WDL can do. This organization has no intention of operating a public
+FaaS with service commitments, now or for the foreseeable future — that space is
+crowded enough already. The focus here is self-hosted infrastructure.
+
 ## Repositories
 
 | Repository | What it is |
@@ -50,10 +60,10 @@ control plane as ordinary tenant workloads.
 ## Dogfooding
 
 WDL is developed by running real applications on it. The public site is a
-first-party Worker running on the WDL Team's experimental hosted preview. WDL
-Chat is the larger reference demo: an AI-assisted Worker development app that
-runs on WDL, generates WDL Worker code, deploys it to throwaway namespaces, and
-calls the preview URL.
+first-party Worker running on the WDL Team's hosted preview. WDL Chat is the
+larger reference demo: an AI-assisted Worker development app that runs on WDL,
+generates WDL Worker code, deploys it to throwaway namespaces, and calls the
+preview URL.
 
 ## Cloudflare
 

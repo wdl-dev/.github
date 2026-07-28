@@ -8,6 +8,8 @@ WDL 是基于原版（stock）Cloudflare workerd 的自托管多租户 Workers �
 
 该平台面向单区域生产运行，而不只是一个演示用的技术栈。D1 和 Durable Objects 具备明确的 failover 语义，runtime、scheduler 和 Workflows 的 dispatch 路径按多副本安全设计。平台运维方仍需负责容量规划、Redis/Valkey 与存储的持久性、入口防护，以及区域级灾备。
 
+有两件事不要混为一谈：**软件本身**和**托管预览**。WDL 软件面向生产环境的自托管，部署在你自己的基础设施上；而 WDL Team 自己运营的那套实例（control plane 在 `api.wdl.dev`、worker 在 `*.wdl.sh`，以及跑在上面的 wdl.dev、wdl.md、chat.wdl.dev）会一直作为 demo 存在：它会随平台迭代随时滚动更新，可能不稳定，不提供任何可用性或持久性承诺——但它展示的就是 WDL 的真实能力。本组织无意运营一个对外提供承诺服务的公共 FaaS，在相当长的时间内也不会——这条赛道已经足够拥挤，我们专注在 self-hosted 基础设施上。
+
 ## 仓库
 
 | 仓库 | 内容 |
@@ -31,7 +33,7 @@ WDL 开发者的工作横跨平台、CLI、支持包、文档、示例和第一�
 
 ## Dogfooding
 
-WDL 靠在其上运行真实应用来驱动开发。公开站点就是一个第一方 Worker，运行在 WDL 团队的实验性托管预览（hosted preview）上。WDL Chat 是更大的参考 demo：一个运行在 WDL 上的 AI 辅助 Worker 开发应用，能生成 WDL Worker 代码、部署到临时 namespace，并调用 preview URL。
+WDL 靠在其上运行真实应用来驱动开发。公开站点就是一个第一方 Worker，运行在 WDL 团队的托管预览（hosted preview）上。WDL Chat 是更大的参考 demo：一个运行在 WDL 上的 AI 辅助 Worker 开发应用，能生成 WDL Worker 代码、部署到临时 namespace，并调用 preview URL。
 
 ## Cloudflare
 
