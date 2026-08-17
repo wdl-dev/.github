@@ -8,8 +8,9 @@ you operate.
 WDL is a self-hosted, multi-tenant Workers platform built on stock Cloudflare
 workerd. It keeps the Workers programming model and Wrangler-shaped workflow,
 then adds the platform layer around workerd: tenant routing, control APIs, auth,
-KV, R2, D1, Durable Objects, Queues, Cron, Workflows, static assets, bindings,
-secrets, logs, metrics, and deployment lifecycle tooling.
+KV, R2, D1, Durable Objects, Queues, Cron, Workflows, namespace-scoped AI,
+static assets, bindings, secrets, logs, metrics, and deployment lifecycle
+tooling.
 
 The platform targets single-region production operation; it is not a demo-only stack.
 D1 and Durable Objects have explicit failover semantics, while the runtime, scheduler,

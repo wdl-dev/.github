@@ -4,7 +4,7 @@
 
 WDL 是一套开源基础设施，用于在你自己运维的服务器上运行 Workers 形态的应用。
 
-WDL 是基于原版（stock）Cloudflare workerd 的自托管多租户 Workers 平台。它保留 Workers 编程模型和 Wrangler 式工作流，并在 workerd 之外补齐平台层：租户路由、控制 API、认证、KV、R2、D1、Durable Objects、Queues、Cron、Workflows、静态资源、bindings、secrets、日志、指标，以及部署生命周期工具。
+WDL 是基于原版（stock）Cloudflare workerd 的自托管多租户 Workers 平台。它保留 Workers 编程模型和 Wrangler 式工作流，并在 workerd 之外补齐平台层：租户路由、控制 API、认证、KV、R2、D1、Durable Objects、Queues、Cron、Workflows、namespace-scoped AI、静态资源、bindings、secrets、日志、指标，以及部署生命周期工具。
 
 该平台面向单区域生产运行，而不只是一个演示用的技术栈。D1 和 Durable Objects 具备明确的 failover 语义，runtime、scheduler 和 Workflows 的 dispatch 路径按多副本安全设计。平台运维方仍需负责容量规划、Redis/Valkey 与存储的持久性、入口防护，以及区域级灾备。
 
