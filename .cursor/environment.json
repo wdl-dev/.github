@@ -1,0 +1,14 @@
+{
+  "name": "WDL workspace",
+  "user": "ubuntu",
+  "install": "./.cursor/install.sh",
+  "repositoryDependencies": [
+    "github.com/wdl-dev/wdl",
+    "github.com/wdl-dev/cli",
+    "github.com/wdl-dev/aws-sigv4",
+    "github.com/wdl-dev/chat",
+    "github.com/wdl-dev/site",
+    "github.com/wdl-dev/docs",
+    "github.com/wdl-dev/adr"
+  ]
+}
