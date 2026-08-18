@@ -1,7 +1,7 @@
 {
   "name": "WDL workspace",
   "user": "ubuntu",
-  "install": "./.cursor/install.sh",
+  "install": "bash /agent/repos/.github/.cursor/install.sh",
   "repositoryDependencies": [
     "github.com/wdl-dev/wdl",
     "github.com/wdl-dev/cli",
